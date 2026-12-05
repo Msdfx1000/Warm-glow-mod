@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "warmglow",
+    "name": "Warm Glow",
+    "description": "Soft warm halos around torches, furnaces, lava and lanterns. Visual only, client-side.",
+    "version": "1.0.0",
+    "mcversion": "1.12.2",
+    "authorList": ["YourName"],
+    "credits": "Made with Minecraft Forge"
+  }
+]
