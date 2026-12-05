@@ -91,7 +91,7 @@ public class WarmGlow {
                     || b == Blocks.FLOWING_LAVA
                     || b == Blocks.GLOWSTONE
                     || b == Blocks.LIT_REDSTONE_LAMP
-                    || b == Blocks.JACK_O_LANTERN
+                    || b == Blocks.LIT_PUMPKIN
                     || b == Blocks.SEA_LANTERN;
         }
     }
